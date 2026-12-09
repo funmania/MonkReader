@@ -44,10 +44,8 @@ body {
 }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
 .brand-mark {
-  width: 38px; height: 38px; border-radius: 12px;
-  background: linear-gradient(145deg, #1c1c1e, #2a2a2d);
-  color: #c7a87a; display: grid; place-items: center;
-  font-family: Georgia, "Times New Roman", serif; font-size: 22px;
+  width: 38px; height: 38px; border-radius: 12px; flex: none;
+  object-fit: cover; background: #fff;
   border: 1px solid var(--hairline);
 }
 .brand-name { font-family: Georgia, "Times New Roman", serif; font-size: 20px; letter-spacing: 0.01em; }

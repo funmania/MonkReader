@@ -52,8 +52,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);f
   background:var(--paper);background:color-mix(in srgb,var(--paper) 82%,transparent);border-bottom:1px solid var(--hair)}
 .nav-in{max-width:var(--max);margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:14px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-inline-end:auto}
-.brand-mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:var(--gold);
-  background:linear-gradient(145deg,#1c1c1e,#2b2b2e);font-family:var(--serif);font-size:21px;border:1px solid var(--hair)}
+.brand-mark{width:36px;height:36px;border-radius:11px;object-fit:cover;background:#fff;border:1px solid var(--hair);flex:none}
 .brand b{font-family:var(--serif);font-weight:400;font-size:19px;letter-spacing:.01em}
 .nav-links{display:flex;gap:2px}
 .nav-links a{color:var(--soft);text-decoration:none;font-size:14.5px;padding:8px 13px;border-radius:999px}
@@ -184,7 +183,7 @@ footer{border-top:1px solid var(--hair);margin-top:64px;padding:26px 0 46px}
 <header class="nav">
   <div class="nav-in">
     <a class="brand" href="index.html" aria-label="MonkReader home">
-      <span class="brand-mark" aria-hidden="true">M</span><b>MonkReader</b>
+      <img class="brand-mark" src="icon.png" alt="" width="36" height="36" aria-hidden="true"><b>MonkReader</b>
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#features" data-i18n="nav.features">Features</a>
