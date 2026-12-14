@@ -1,0 +1,8 @@
+# MonkReader
+MonkReader reads anything aloud: PDFs, EPUBs, scans, and 100,000+ free classic books, in 31 languages, on iOS, Mac and Android. Free to start.
+- Site: https://monkreader.com
+- iOS: https://apps.apple.com/monkreader/id6804973353
+- Android: https://play.google.com/store/apps/details?id=com.uc.bolekani
+- Free audiobooks: https://monkreader.com/audiobooks/
+- Text to speech: https://monkreader.com/text-to-speech/
+- PDF to audio: https://monkreader.com/pdf-to-audio/
