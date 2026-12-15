@@ -566,6 +566,11 @@ var STR = Object.assign({
       var k = el.getAttribute("data-i18n-alt");
       if(d[k]!==undefined) el.setAttribute("alt", d[k]);
     });
+    var SHOTS = ["iphone-01-onboarding.jpg","iphone-02-library.jpg","iphone-03-reader.jpg","iphone-04-nowplaying.jpg","iphone-05-listen.jpg","iphone-06-discover.jpg","iphone-07-atelier.jpg"];
+    var gals = document.querySelectorAll('img[data-i18n-alt^="gal.g"]');
+    for(var gi=0; gi<gals.length && gi<SHOTS.length; gi++){
+      gals[gi].src = (code==="en-US") ? ("home-assets/"+SHOTS[gi]) : ("home-assets/"+code+"/"+SHOTS[gi]);
+    }
     document.documentElement.lang = code;
     document.documentElement.dir = RTL[code.split("-")[0]] ? "rtl" : "ltr";
     document.title = (code==="en-US") ? "MonkReader — Any PDF, just press play" : ("MonkReader — " + (d["hero.title"]||""));
