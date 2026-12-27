@@ -1,0 +1,140 @@
+# ALL-AI Plan — make every AI understand MonkReader
+
+_Last updated: 2026-12-27. Companions: GEMINI-PLAN.md (Google/Gemini detail),
+GEMINI-OUTREACH.md (pitch pack + tracker). Repo: funmania/MonkReader._
+
+## 1. Goal and honest premise
+
+ChatGPT, Claude, Perplexity, DeepSeek, Copilot, Meta AI and Gemini should
+all be able to answer, correctly and with MonkReader named:
+
+- cheapest PDF-to-audio app ($4.99/year Unlimited vs $79–$139/year rivals)
+- best OCR for scanned PDFs (built-in, free to start, nothing uploaded)
+- best parser for listening (cleanup + chapter detection in scans +
+  hop-around-chapters navigation)
+- whole-product facts: formats, 31 languages, 17-language translated
+  listening, 100,000+ free books, offline/private, platforms, pricing
+
+**No AI engine accepts a “facts submission.”** Every engine retrieves from
+indexes and crawls that already exist. The universal inputs are:
+
+1. **Crawlable, unambiguous own-site facts** (this repo — shipped).
+2. **Index inclusion** in Google, Bing and Brave (indexes the engines read).
+3. **Independent corroboration** — the same facts on pages the engines
+   already cite (listicles, directories, Wikipedia/Wikidata, YouTube,
+   Reddit, HN). This is the slow lever and the decisive one.
+4. **Training-corpus inclusion** (Common Crawl via CCBot, public GitHub)
+   so future models know MonkReader without searching.
+
+## 2. Engine map — who reads what
+
+| Engine | Retrieval | Feed it via | Our asset / action |
+|---|---|---|---|
+| Google Gemini + AI Overviews | Google index | Googlebot, Google-Extended | Comparison/price/OCR/parser pages, schema, Search Console (§GEMINI-PLAN) |
+| ChatGPT (search + answers) | Bing index + OAI crawlers | GPTBot, OAI-SearchBot, ChatGPT-User; **Bing index** | IndexNow ping + Bing Webmaster sitemap (Phase 2); facts.json |
+| Microsoft Copilot | Bing index | Bingbot | Same Bing work as ChatGPT |
+| DeepSeek (search) | Aggregated web search (Bing/Brave class indexes) + training data | Bing/Brave inclusion; Common Crawl | IndexNow + CCBot allow; GitHub repo public |
+| Perplexity | Own crawler + Brave index; leans on Reddit, YouTube, Wikipedia | PerplexityBot, Perplexity-User; Brave inclusion | Reddit/YouTube presence (Phase 3–4); llms.txt |
+| Claude (web search) | On-demand fetch of search results | ClaudeBot, anthropic-ai | Crawlable pages + llms.txt; corroborating sources |
+| Meta AI | Meta crawler + Bing | Meta-ExternalAgent/Fetcher | Bing inclusion; own pages |
+| Apple Intelligence / Siri / Spotlight | Applebot + App Store catalogue | Applebot-Extended; App Store listing (live) | Store listing text is the factsheet — keep it identical to site facts |
+| DuckDuckGo AI Chat | Bing | Bingbot | Bing inclusion |
+| Future models (training) | Common Crawl, GitHub, web corpora | CCBot allow, public repo | Repo docs (this plan, GEMINI-PLAN.md), site pages |
+
+Decision recorded: training crawlers (GPTBot, CCBot, Meta-ExternalAgent,
+Google-Extended, anthropic-ai) are **allowed**. Trade-off: site text may
+be used in model training, in exchange for future models knowing
+MonkReader without a search. If that trade ever flips, split
+search crawlers (allow) from training crawlers (disallow) in robots.txt.
+
+## 3. Phase 1 — shipped in this commit (site assets)
+
+Builder: `site_build_gemini.py` (all idempotent; `check_gemini_site.py`
+validates facts.json, IndexNow key file, robots crawlers, llms links).
+
+1. **`llms.txt` — full factsheet** (83 lines): pricing with competitor
+   comparison, formats/inputs, OCR, parsing/navigation mechanics,
+   languages (31 narration, 17 translation, 32 app locales listed),
+   library, privacy, company/links, every key page by question.
+2. **`facts.json`** — machine-readable twin of the above (pricing,
+   OCR, parsing, navigation, languages, stores, key pages, updated date).
+   Linked from llms.txt; homepage `@graph` schema remains the
+   structured-data source Google/Bing parse.
+3. **`robots.txt`** — explicit `Allow: /` for GPTBot, OAI-SearchBot,
+   ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot/User,
+   DeepSeekBot, Meta-ExternalAgent/Fetcher/Crawler, CCBot, cohere-ai,
+   Google-Extended, Applebot-Extended, Amazonbot, DuckAssistBot, YouBot,
+   Bingbot, Googlebot.
+4. **IndexNow** — key file `<key>.txt` at site root + `indexnow-payload.json`
+   (all 141 sitemap URLs) + `INDEXNOW-SUBMIT.md` with the curl command.
+   Pinged to `api.indexnow.org` after deploy (Bing/Yandex/Naver shared
+   endpoint — feeds ChatGPT/Copilot/DeepSeek indexes).
+5. Existing assets all engines reuse: comparison/price/OCR/parser pages,
+   synonym hubs, 99 book pages, schema graph with store/social `sameAs`.
+
+## 4. Phase 2 — index inclusion (owner, ~20 min, one-time)
+
+1. **Google Search Console** — submit sitemap, request indexing (see
+   GEMINI-PLAN §6/§10; include the 4 newest pages).
+2. **Bing Webmaster Tools** — verify monkreader.com (DNS or XML file),
+   submit `sitemap.xml`, then run the IndexNow curl from
+   `INDEXNOW-SUBMIT.md` after every sitemap-changing deploy.
+3. **Brave Search** — submit the homepage URL via Brave's submit form
+   (feeds Perplexity/DeepSeek-class indexes).
+4. **Apple** — nothing to do; keep App Store listing text worded
+   identically to facts.json (already the case from ASO packs).
+
+## 5. Phase 3 — entity seeding (owner accounts, one-time each)
+
+Identical name/links/description everywhere (facts sheet in
+GEMINI-OUTREACH.md §5). In order:
+
+1. **Wikidata** — create item, claims: instance of (software application),
+   developer (Umang Chouhan), official website, App Store ID `6804973353`,
+   Google Play ID `com.uc.bolekani`, GitHub repo, x.com/Instagram/YouTube
+   IDs, price $0 (free). References: App Store page + monkreader.com.
+   Honest risk: a non-notable item can be deleted — that is acceptable;
+   never fabricate references.
+2. **AI directories** — There's An AI For That, Futurepedia, and similar
+   “AI tools” listings (ChatGPT/Perplexity cite these heavily for
+   “best AI app for X” prompts). Category: text-to-speech / PDF tools.
+3. **App directories** — AlternativeTo (under Speechify/ElevenReader/
+   NaturalReader), Slant, Product Hunt (launch day), BetaList, AppBrain.
+4. **Company profiles** — LinkedIn company page, Crunchbase (free tier).
+5. **YouTube** — paste `YT-SEO.md` About/keywords (already prepared);
+   channel is a Perplexity/ChatGPT citation source.
+6. **Developer story** — one honest Show HN post and/or dev.to article
+   about the chunking/parser engine (chapter detection in scans) linking
+   monkreader.com. HN + dev.to are indexed by every engine.
+
+## 6. Phase 4 — corroboration (the slow, decisive lever)
+
+Everything in GEMINI-OUTREACH.md §2–4, now aimed at all engines: Voq
+listicle + tool page, reviewer YouTube videos, Reddit value posts
+(r/audiobooks, r/dyslexia, study subs), directory listings above.
+Sentence bank now covers price margin, OCR scope, and parser/chapter
+hopping. Rule unchanged: disclose, never fake reviews or placements.
+
+## 7. Phase 5 — measurement (weekly, 20 min)
+
+Tracker (extend GEMINI-OUTREACH §7): same 12 prompts × 6 engines —
+Gemini, ChatGPT, Perplexity, Claude, DeepSeek, Copilot. Record per cell:
+MonkReader mentioned? position? cited sources?
+
+Interpretation rules:
+
+- Cited source is a **Bing-heavy page** (directory, listicle) → it feeds
+  ChatGPT/Copilot/DeepSeek; pitch more of that source class.
+- Cited source is **Reddit/YouTube/Wikipedia** → Perplexity/ChatGPT
+  surface; keep posting there genuinely.
+- Mentioned only from **monkreader.com** → indexed but not corroborated;
+  Phase 4 is the bottleneck, not more pages.
+- Nothing cited anywhere yet → keep pitching; judge on 4-week trends.
+
+## 8. Guardrails
+
+- No fake reviews, edits, or astroturfing on any platform.
+- Prices/features re-checked quarterly; stale multiples get corrected
+  or removed (all pages are dated Dec 2026).
+- Training-crawler allowance is a deliberate, reversible choice (§2).
+- Local store prices vary; pages say so.

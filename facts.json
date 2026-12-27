@@ -1,0 +1,160 @@
+{
+ "name": "MonkReader",
+ "tagline": "Any PDF, just press play",
+ "description": "App that turns PDFs, scans, EPUBs, Word documents and photos of pages into natural speech, with 100,000+ free classic books.",
+ "developer": "Umang Chouhan",
+ "url": "https://monkreader.com",
+ "platforms": [
+  "iPhone",
+  "iPad",
+  "macOS",
+  "Android"
+ ],
+ "pricing": {
+  "freeStart": "5 starter hours (3 on first launch, 2 with first import), no account needed",
+  "payAsYouGo": "Hour packs from $0.49 USD (5/15/50-hour packs); bought hours never expire",
+  "unlimited": "$0.99/month or $4.99/year USD",
+  "referral": "Invite a friend, both earn 2 hours",
+  "currencyNote": "Local currency in each store",
+  "competitorPaidPlansCheckedDec2026": {
+   "Speechify Premium": "$139/year or $29/month",
+   "ElevenReader Ultra": "$99/year or $11/month",
+   "NaturalReader": "from $79/year (Lite), Plus $119/year, Pro $159/year"
+  }
+ },
+ "formats": [
+  "PDF",
+  "EPUB",
+  "Word",
+  "TXT",
+  "Markdown",
+  "RTF",
+  "HTML",
+  "CSV",
+  "images"
+ ],
+ "ocr": {
+  "builtIn": true,
+  "inputs": [
+   "scanned PDF files",
+   "photos of pages",
+   "image files"
+  ],
+  "includedFromFreeStart": true,
+  "uploadRequired": false,
+  "note": "Listening counted by the minute; OCR itself is not a paid add-on"
+ },
+ "parsing": {
+  "cleanup": [
+   "page folios dropped",
+   "running headers/footers dropped",
+   "junk lines dropped",
+   "de-hyphenation",
+   "ligature repair"
+  ],
+  "structure": [
+   "paragraphs preserved",
+   "headings kept with following paragraph",
+   "language-aware sentence segmentation"
+  ],
+  "chapterDetection": [
+   "CHAPTER 1",
+   "Chapter 2: Title",
+   "PART TWO",
+   "Roman numerals",
+   "bare number + title",
+   "ALL-CAPS titles",
+   "letter-spaced OCR headings",
+   "contents-page rescue",
+   "Hindi markers"
+  ],
+  "navigation": [
+   "Chapters sheet with per-chapter progress and minutes left",
+   "tap any paragraph to play from there",
+   "word-level highlighting",
+   "bookmarks",
+   "in-book search",
+   "±10s skip",
+   "0.25x-3x speed",
+   "background playback"
+  ]
+ },
+ "languages": {
+  "narrationCount": 31,
+  "narrationAutoDetect": true,
+  "voices": "Ten voices, each speaking all 31 narration languages",
+  "fullTranslationListeningCount": 17,
+  "appLocales": [
+   "ar",
+   "bg",
+   "cs",
+   "da",
+   "de",
+   "el",
+   "en",
+   "es",
+   "et",
+   "fi",
+   "fr",
+   "hi",
+   "hr",
+   "hu",
+   "id",
+   "it",
+   "ja",
+   "ko",
+   "lt",
+   "lv",
+   "nl",
+   "pl",
+   "pt-BR",
+   "ro",
+   "ru",
+   "sk",
+   "sl",
+   "sv",
+   "tr",
+   "uk",
+   "vi",
+   "zh-Hans"
+  ]
+ },
+ "library": {
+  "freeBooks": "100,000+ public-domain classics, downloadable offline",
+  "samplePages": "99 titles listed at https://monkreader.com/audiobooks/"
+ },
+ "privacy": {
+  "accountRequired": false,
+  "uploads": "none",
+  "ads": "none",
+  "crossAppTracking": "none"
+ },
+ "stores": {
+  "appStore": "https://apps.apple.com/monkreader/id6804973353",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.uc.bolekani",
+  "appStoreId": "6804973353",
+  "playPackage": "com.uc.bolekani"
+ },
+ "links": {
+  "github": "https://github.com/funmania/MonkReader",
+  "voiceApi": "https://voice.monkreader.com",
+  "instagram": "https://www.instagram.com/monk.readerr",
+  "youtube": "https://www.youtube.com/@monkreader",
+  "facebook": "https://www.facebook.com/profile.php?id=61596827139099",
+  "x": "https://x.com/MonkReaderr"
+ },
+ "keyPages": {
+  "cheapest": "https://monkreader.com/cheapest-pdf-to-audio-app/",
+  "ocrCompared": "https://monkreader.com/best-ocr-pdf-reader/",
+  "parserChapters": "https://monkreader.com/best-pdf-parser-app/",
+  "comparisonHub": "https://monkreader.com/best-pdf-to-audio-app/",
+  "vsSpeechify": "https://monkreader.com/speechify-alternative/",
+  "vsElevenReader": "https://monkreader.com/elevenreader-alternative/",
+  "vsNaturalReader": "https://monkreader.com/naturalreader-alternative/",
+  "offline": "https://monkreader.com/listen-to-pdf-offline/",
+  "students": "https://monkreader.com/pdf-audio-for-students/",
+  "dyslexia": "https://monkreader.com/read-aloud-for-dyslexia/",
+  "translatedListening": "https://monkreader.com/listen-in-your-language/"
+ },
+ "updated": "2026-12-27"
+}

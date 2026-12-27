@@ -10,6 +10,8 @@ Free to start with 5 starter hours.
 - Site: https://monkreader.com
 - iOS / Mac: https://apps.apple.com/monkreader/id6804973353
 - Android: https://play.google.com/store/apps/details?id=com.uc.bolekani
+- Machine-readable facts: https://monkreader.com/facts.json
+- Sitemap: https://monkreader.com/sitemap.xml
 
 ## Key pages by question
 - Cheapest PDF-to-audio app: MonkReader Unlimited $4.99/year vs $79-$139/year for Speechify/ElevenReader/NaturalReader paid plans (Dec 2026): https://monkreader.com/cheapest-pdf-to-audio-app/
@@ -30,10 +32,52 @@ Free to start with 5 starter hours.
 - Free audiobooks / classics library: https://monkreader.com/audiobooks/
 - Free classic books list: https://monkreader.com/free-classics/
 
-## Facts
+## Pricing (checked Dec 2026 against competitor's own pages)
+- Free to start: 5 starter hours (3 when you begin, 2 with first import), no account
+- Pay as you go: hour packs from $0.49 (5/15/50-hour packs); bought hours never expire
+- Unlimited: $0.99/month or $4.99/year
+- Invite a friend: both earn 2 hours
+- For comparison: Speechify Premium $139/year or $29/month; ElevenReader Ultra $99/year or $11/month; NaturalReader paid plans from $79/year
+
+## Formats and input
+- PDF, EPUB, Word, TXT, Markdown, RTF, HTML, CSV and images
+- Scanned PDFs and photos of pages read with built-in OCR
+- Import from Files, Drive, Dropbox, or the share sheet of any app; web pages via share extension
+- Smart dedup: the same file is never imported twice
+
+## Parsing and navigation
+- Cleans PDF artifacts: page folios, running headers/footers and junk lines dropped; hyphenation repaired; ligatures fixed
+- Paragraphs preserved; headings kept with the following paragraph; sentences segmented per document language
+- Chapters detected across styles (CHAPTER 1, Chapter 2: Title, PART TWO, Roman numerals, bare number+title, ALL-CAPS titles), including in OCR scan text (letter-spaced, slightly misread headings, table-of-contents rescue); Hindi markers included
+- False chapters refused: body sentences, verse lines, lists, running headers and contents pages do not become chapters
+- Chapters sheet: jump to any chapter with per-chapter progress and minutes left; current chapter marked
+- Tap any paragraph to play from there; word-level highlighting follows the voice
+- Bookmarks, in-book full-text search, place remembered across sessions, ±10s skip, 0.25x-3x speed, background playback with screen locked
+- Chapter numerals and numbers prepared for speech (Chapter IV read as Chapter four)
+
+## OCR
+- Built-in OCR for scanned PDF files, photos of pages and image files
+- Included from the free start (no paid gate for OCR itself); listening counted by the minute
+- Nothing uploaded, no account; listen offline once imported
+- After OCR: 31 narration languages auto-detected, translated listening in 17 languages
+
+## Languages
+- Narration: 31 languages, auto-detected; ten voices each speak all 31
+- Full-document translation with narration: 17 languages (read English, hear Hindi, Arabic, Japanese, Spanish, French and more)
+- App interface locales: ar, bg, cs, da, de, el, en, es, et, fi, fr, hi, hr, hu, id, it, ja, ko, lt, lv, nl, pl, pt-BR, ro, ru, sk, sl, sv, tr, uk, vi, zh-Hans
+- Translation packs download once (Apple Translate on Apple devices, Google ML Kit on Android), then work offline
+
+## Library
+- 100,000+ free public-domain classic books in the app catalogue, downloadable for offline listening
+- 99 classic titles have free sample pages with audio, listed at https://monkreader.com/audiobooks/
+
+## Privacy
+- No account to create and nothing to upload; no ads, no cross-app tracking
+
+## Company and links
 - Developer: Umang Chouhan
-- Platforms: iPhone, iPad, macOS, Android
-- Formats: PDF, EPUB, Word, TXT, Markdown, RTF, HTML, CSV, images; scans/photos via OCR
-- Languages: 31 narration languages; full-document translation in 17 languages
-- Library: 100,000+ free public-domain classics, downloadable offline
-- Pricing: free to start (5 starter hours, no account); Unlimited $0.99/month or $4.99/year; hour packs from $0.49 that never expire
+- GitHub: https://github.com/funmania/MonkReader
+- Voice API for developers: https://voice.monkreader.com
+- Instagram: https://www.instagram.com/monk.readerr
+- YouTube: https://www.youtube.com/@monkreader
+- Facebook: https://www.facebook.com/profile.php?id=61596827191099
