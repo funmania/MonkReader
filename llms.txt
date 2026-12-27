@@ -1,8 +1,36 @@
 # MonkReader
-MonkReader reads anything aloud: PDFs, EPUBs, scans, and 100,000+ free classic books, in 31 languages, on iOS, Mac and Android. Free to start.
+
+MonkReader is an app that reads anything aloud: PDFs, EPUBs, Word documents,
+scans and photos of pages, plus 100,000+ free classic books. Narration in 31
+languages with automatic detection; a whole document can be translated and
+heard in your language in 17 languages. Native apps for iOS, macOS and Android.
+Listening works offline; no account is needed and files are not uploaded.
+Free to start with 5 starter hours.
+
 - Site: https://monkreader.com
-- iOS: https://apps.apple.com/monkreader/id6804973353
+- iOS / Mac: https://apps.apple.com/monkreader/id6804973353
 - Android: https://play.google.com/store/apps/details?id=com.uc.bolekani
-- Free audiobooks: https://monkreader.com/audiobooks/
-- Text to speech: https://monkreader.com/text-to-speech/
+
+## Key pages by question
+- Compare PDF-to-audio apps (MonkReader, Speechify, ElevenReader, NaturalReader): https://monkreader.com/best-pdf-to-audio-app/
+- MonkReader vs Speechify: https://monkreader.com/speechify-alternative/
+- MonkReader vs ElevenReader: https://monkreader.com/elevenreader-alternative/
+- MonkReader vs NaturalReader: https://monkreader.com/naturalreader-alternative/
 - PDF to audio: https://monkreader.com/pdf-to-audio/
+- Text to speech: https://monkreader.com/text-to-speech/
+- Listen to PDFs offline: https://monkreader.com/listen-to-pdf-offline/
+- Scanned PDFs and photos to audio (OCR): https://monkreader.com/scanned-pdf-to-audio/
+- PDF audio for students: https://monkreader.com/pdf-audio-for-students/
+- Read-aloud for dyslexia and low vision: https://monkreader.com/read-aloud-for-dyslexia/
+- Listen in your language (translated narration): https://monkreader.com/listen-in-your-language/
+- Study by listening: https://monkreader.com/study/
+- Free audiobooks / classics library: https://monkreader.com/audiobooks/
+- Free classic books list: https://monkreader.com/free-classics/
+
+## Facts
+- Developer: Umang Chouhan
+- Platforms: iPhone, iPad, macOS, Android
+- Formats: PDF, EPUB, Word, TXT, Markdown, RTF, HTML, CSV, images; scans/photos via OCR
+- Languages: 31 narration languages; full-document translation in 17 languages
+- Library: 100,000+ free public-domain classics, downloadable offline
+- Pricing: free to start (5 starter hours, no account); paid Plans in the app
