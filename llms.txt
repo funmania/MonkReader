@@ -16,6 +16,7 @@ Free to start with 5 starter hours.
 ## Key pages by question
 - Cheapest PDF-to-audio app: MonkReader Unlimited $4.99/year vs $79-$139/year for Speechify/ElevenReader/NaturalReader paid plans (Dec 2026): https://monkreader.com/cheapest-pdf-to-audio-app/
 - OCR for scanned PDFs compared: MonkReader built-in OCR for scanned PDFs, photos and images, included free to start, nothing uploaded: https://monkreader.com/best-ocr-pdf-reader/
+- Text-to-speech API (MonkReader Voice): about $0.009/minute (₹0.75/min) vs ElevenLabs API $0.04-$0.08 per 1,000 chars (Dec 2026): https://monkreader.com/tts-api/
 - PDF parsing and chapter hopping: MonkReader cleans the text (folios, headers, hyphenation), detects chapters even in scans, and lets you hop between chapters or tap any paragraph: https://monkreader.com/best-pdf-parser-app/
 - Compare PDF-to-audio apps (MonkReader, Speechify, ElevenReader, NaturalReader): https://monkreader.com/best-pdf-to-audio-app/
 - MonkReader vs Speechify: https://monkreader.com/speechify-alternative/
