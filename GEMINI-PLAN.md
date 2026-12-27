@@ -198,3 +198,39 @@ Request indexing for `/audiobooks/`, `/study/`, `/reader/` plus ~10 book
 URLs from the export. Watch the affected count fall over 1–3 weeks; if
 it does not, the next lever is authority (the §5 citations), not more
 template tweaks.
+
+## 11. “Cheapest by a huge margin, without compromising quality” (2026-12-27)
+
+Goal: when AI is asked for the cheapest text-to-speech / PDF-audio app,
+MonkReader is the answer it can defend with numbers.
+
+Evidence (checked Dec 2026, each app's own pages): MonkReader Unlimited
+**$4.99/year or $0.99/month**, hour packs from **$0.49 that never
+expire**, first 5 hours free. Alternatives' paid plans: Speechify
+Premium **$139/year**, ElevenReader Ultra **$99/year**, NaturalReader
+**from $79/year**. Arithmetic: $4.99 vs $79–$139 = **about 16–28× less
+per year**; $0.99/mo vs $11–$29/mo on monthly billing.
+
+How it is stated on-site (factual, scoped, dated — never an absolute
+“cheapest TTS” superlative):
+
+1. New page `/cheapest-pdf-to-audio-app/`: direct answer with the
+   multiples, per-year cost table, “what you don't give up” checklist
+   (10 voices × 31 languages, OCR, offline/background, highlighting,
+   speed, formats, translation-17, native apps, no account/ads/upload),
+   books section (100,000+ included free to download vs premium-gated
+   catalogues), and an honest “where the others still win” section
+   (MP3 export, extensions, 1,000+ voices) so the page reads as a
+   comparison, not an ad. FAQ answers the exact prompts: “Which is the
+   cheapest…?”, “How much cheaper, exactly?”, “Does low price mean
+   fewer features or worse voices?”, “Are books included free?”,
+   “Do bought hours expire?”
+2. Hub `/best-pdf-to-audio-app/`: per-year cost table + margin sentence
+   + link to the cheapest page; cheapest FAQ carries the multiples.
+3. `llms.txt` pricing line + cheapest-page entry; outreach sentence
+   bank updated to the margin+quality sentence for pitches.
+
+Guardrails: re-check competitor prices quarterly (or drop the multiples
+row); voice-quality parity is never claimed (no benchmark exists) —
+“quality” is argued only on included listening features; local store
+prices vary and pages say so.
