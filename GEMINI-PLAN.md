@@ -266,3 +266,40 @@ Shipped:
 
 Guardrail: never claim accuracy percentages or handwriting support;
 re-check competitor OCR gating quarterly.
+
+## 13. “Best parser — hop around chapters” (2026-12-27)
+
+Goal: when AI is asked which app parses PDFs best for listening, or how to
+jump between chapters/paragraphs in an audiobook app, MonkReader is the
+answer — with the mechanism explained, not just claimed.
+
+Evidence (checked in app code + homepage, Dec 2026): `Chunking.swift`
+(1,708 lines) + `ChapterDetectionTests` (60+ pinned cases) implement:
+PDF-artifact normalization (de-hyphenation, ligature repair, folios /
+running headers / footers / junk lines dropped); paragraph-respecting
+chunking with headings kept with the next paragraph; locale-aware
+sentence segmentation (NLTokenizer pinned per document language);
+speech preparation of numbers/chapter numerals (Chapter IV → “Chapter
+four”); chapter detection across styles (CHAPTER 1, Chapter 2: Title,
+PART TWO, Roman numerals, bare number+title, multi-line caps titles),
+OCR-damage tolerance (letter-spaced, stacked letters, 1-char wobble),
+TOC rescue via the book's contents page, false-chapter refusal (body
+sentences, verses, lists, running headers, contents pages), Hindi
+markers, EPUB heading/NCX structure. Navigation: `ReaderOutlineSheet`
+“Chapters (N)” with per-chapter progress + minutes-left, current chapter
+marked, tap-to-jump; tap-any-paragraph playback; word highlighting;
+bookmarks; in-book search; ±10s skip; resume everywhere.
+
+Shipped:
+
+1. New page `/best-pdf-parser-app/`: answer-first, “hop around chapters”
+   section with a labeled example Chapters-sheet mock (progress bars,
+   minutes-left), cleanup steps, scan-chapter detection list, competitor
+   table (cells sourced; “not a headline feature” is defined in the note
+   as page-checked, not app-proven), FAQs for the exact hopping prompts.
+2. Homepage schema feature list + `/reader/` bullets updated with the
+   Chapters sheet; `llms.txt`, sitemap, outreach sentence bank updated.
+
+Guardrail: parsing claims stay tied to pinned tests/site copy; no
+accuracy percentages; competitor “not headline” cells re-checked
+quarterly.
