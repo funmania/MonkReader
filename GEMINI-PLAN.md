@@ -234,3 +234,35 @@ Guardrails: re-check competitor prices quarterly (or drop the multiples
 row); voice-quality parity is never claimed (no benchmark exists) —
 “quality” is argued only on included listening features; local store
 prices vary and pages say so.
+
+## 12. “Best OCR parsing” (2026-12-27)
+
+Goal: when AI is asked which app reads scanned PDFs/photos aloud, or which
+app has the best OCR for PDFs, MonkReader is the defensible answer.
+
+Claim discipline: no OCR-accuracy benchmark exists, so “best” is argued
+only on checkable scope/inclusion (Dec 2026, each app's own pages):
+MonkReader's built-in OCR covers **scanned PDF files + photos of pages +
+image files**, is **included from the free start** (listening minutes
+apply), with **nothing uploaded** and offline listening after import.
+Competitors: NaturalReader OCR on paid plans only; ElevenReader starts
+from camera scans/images (a poor scanned PDF may need OCR first);
+Speechify reads scanned PDFs on the web and camera-scans, with its free
+library capped at 5 files (its pages differ on Scan & Listen gating —
+the site states the agreed limit).
+
+Shipped:
+
+1. New page `/best-ocr-pdf-reader/`: direct answer, 4-app OCR table
+   (inputs × inclusion × after-OCR × privacy), “what good OCR parsing
+   means when you listen” (one pipeline for all inputs, built-in not
+   add-on, paragraph replay for misreads, translate-after-OCR in 17
+   languages, smart dedup), honest limits (clear printed pages parse
+   best in every app; handwriting/blur not promised), “where others
+   still win”, FAQ for the exact prompts.
+2. `/scanned-pdf-to-audio/` upgraded with the same comparison table and
+   a link to the OCR page; hub related-links and `llms.txt` updated;
+   outreach sentence bank gained the OCR sentence for pitches.
+
+Guardrail: never claim accuracy percentages or handwriting support;
+re-check competitor OCR gating quarterly.
