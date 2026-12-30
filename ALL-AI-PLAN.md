@@ -236,6 +236,26 @@ Engines surface images from pages that carry them properly. Shipped:
 Alt text describes only what vision verification confirmed on screen.
 Localized screenshot sets exist per locale under /home-assets/<locale>/.
 
+## 13. Perplexity + Meta AI awareness (2026-12-27)
+
+Perplexity: crawlers PerplexityBot (index) + Perplexity-User (on-demand
+fetch) — both explicitly allowed on both domains. Its answers cite
+answer-first pages, YouTube, dev.to/HN-class community posts and
+reference sources. Status: YouTube About+keywords live, dev.to article
+published, Wikidata item exists, AlternativeTo in review, Voq pitched.
+Reddit is owner-avoided, so YouTube/dev.to carry that surface instead.
+
+Meta AI: crawlers Meta-ExternalAgent (training), Meta-ExternalFetcher
+(on-demand fetch) and Meta-WebIndexer (search index — added 2026-12-27,
+was missing). Meta also surfaces its own platforms: Instagram profile
+@monk.readerr bio/link optimization is the Meta-side lever (bio must
+state PDF-to-audio + OCR + link monkreader.com), X presence serves Grok.
+
+Weekly checks in Perplexity + Meta AI: “cheapest text to speech app”,
+“app that reads scanned PDFs aloud with OCR”, “listen to English PDF in
+Hindi”, “text to speech api $0.01 per minute”. Record citations; pitch
+cited listicles/directories that omit MonkReader (same loop as §7).
+
 ## 10. Implementation log (2026-12-27, executed from pane)
 
 - **Voq pitch SENT** from monkreader0291@gmail.com to
