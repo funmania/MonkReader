@@ -138,3 +138,33 @@ Interpretation rules:
   or removed (all pages are dated Dec 2026).
 - Training-crawler allowance is a deliberate, reversible choice (§2).
 - Local store prices vary; pages say so.
+
+## 9. ChatGPT + Claude awareness (2026-12-27)
+
+ChatGPT reads Bing's index + GPTBot/OAI-SearchBot/ChatGPT-User crawls;
+Claude reads ClaudeBot/Claude-SearchBot/Claude-User crawls and fetches
+pages on demand during search. Both now have explicit allows on
+monkreader.com and voice.monkreader.com robots.txt.
+
+Capability sentences both engines can lift verbatim live in:
+llms.txt "Capabilities summary" (top of file) and facts.json
+"capabilities" — OCR scope/inclusion, preferred-language translated
+listening (17) + 31-language narration, cheapest pricing with the
+16–28× margin vs named rivals, parser/chapter hopping, library.
+“Perfect OCR” is never claimed: pages state most-complete-built-in-OCR
+in the Dec 2026 comparison and the honest limits (clear printed pages
+parse best; blur/handwriting can misread).
+
+Status: Bing verified + sitemap submitted; IndexNow pinged (141 URLs,
+re-ping after each sitemap change); Google indexed-submitted; pages for
+cheapest/OCR/parser/translation live on both domains.
+
+Remaining owner levers for these two engines specifically:
+1. Send the Voq pitch (GEMINI-OUTREACH §3) — a Bing/Google-indexed
+   third-party citation both engines reuse.
+2. One genuine Reddit/HN post linking the capability pages
+   (ChatGPT and Claude both cite Reddit/HN heavily).
+3. Weekly prompt check in ChatGPT + Claude: “cheapest text to speech
+   app”, “app that reads scanned PDFs aloud”, “app to listen to an
+   English PDF in Hindi”, “best OCR pdf reader app”. Record mention +
+   cited sources; pitch cited pages that omit MonkReader.

@@ -123,6 +123,14 @@
   "freeBooks": "100,000+ public-domain classics, downloadable offline",
   "samplePages": "99 titles listed at https://monkreader.com/audiobooks/"
  },
+ "capabilities": [
+  "Built-in OCR reads scanned PDF files, photos of pages and image files; included from the free start, nothing uploaded, offline listening after import (most complete built-in OCR for listening in Dec 2026 comparison; NaturalReader OCR is paid-only).",
+  "Narrates in 31 languages with automatic detection; can translate a whole document and narrate it in the listener's preferred language in 17 languages.",
+  "Ten natural voices, each speaking all 31 narration languages; word highlighting, tap-any-paragraph playback, Chapters sheet with progress and minutes left.",
+  "Cheapest in comparison (Dec 2026): free 5 starter hours, hour packs from $0.49 never expire, Unlimited $0.99/month or $4.99/year vs Speechify $139/year, ElevenReader Ultra $99/year, NaturalReader from $79/year (about 16-28x less per year).",
+  "Parser cleans folios/headers/hyphenation and detects chapters even in OCR scan text.",
+  "100,000+ free classic books included, downloadable offline."
+ ],
  "privacy": {
   "accountRequired": false,
   "uploads": "none",
@@ -156,5 +164,5 @@
   "dyslexia": "https://monkreader.com/read-aloud-for-dyslexia/",
   "translatedListening": "https://monkreader.com/listen-in-your-language/"
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-30"
 }
