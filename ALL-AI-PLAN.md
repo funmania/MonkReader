@@ -189,9 +189,13 @@ Remaining owner levers for these two engines specifically:
   Google Play ID com.uc.bolekani.
 - **Skipped deliberately**: TAAFT (paid-only, from $49), Futurepedia
   (signup wall, low impact) — revisit only if a free submit opens.
-- **Still owner-login items**: HN Show post + Reddit post (drafts in
-  §4/§6; post from owner's accounts with disclosure), Crunchbase/LinkedIn
+- **Reddit avoided (owner decision, 2026-12-27)**: do not post to Reddit.
+  Community presence routes to dev.to (done), HN (warm-up then Show HN),
+  and YouTube instead.
+- **Still owner-login items**: HN Show post (draft in §4/§6; post from
+  owner's account with disclosure after warm-up comments), Crunchbase/LinkedIn
   company pages, Product Hunt launch day (API + app separate launches).
+  Reddit: avoided per owner (see above).
 - **HN Show attempt (2026-12-27)**: account `monkreader` created; submit
   hit HN's new-account Show HN restriction (/showlim) — post not recorded,
   submissions empty. Retry same draft after account warms up with genuine
