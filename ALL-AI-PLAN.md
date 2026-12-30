@@ -168,3 +168,27 @@ Remaining owner levers for these two engines specifically:
    app”, “app that reads scanned PDFs aloud”, “app to listen to an
    English PDF in Hindi”, “best OCR pdf reader app”. Record mention +
    cited sources; pitch cited pages that omit MonkReader.
+
+## 10. Implementation log (2026-12-27, executed from pane)
+
+- **Voq pitch SENT** from monkreader0291@gmail.com to
+  julesignaciocanlas@gmail.com (their published Chrome Web Store contact;
+  no contact page exists). Verified in Sent. Re-check reply in 7 days.
+- **YouTube @MonkReaderr**: channel keywords pasted + saved (Settings →
+  Channel → Basic info, 21 keywords from YT-SEO.md); About description
+  published (Customization → Profile) with OCR/parser/translation/price
+  lines + app-link; “Get MonkReader” link already present. Verified on
+  public channel page.
+- **AlternativeTo**: submitted, in free review queue (declined $35
+  priority), linked as alternative to ElevenReader, Speechify,
+  NaturalReader. Page exists at /software/monkreader/ (owner-visible
+  until approved).
+- **Wikidata**: item Q143139357 created (label+description, API-verified).
+  Statements blocked by new editor UI (value field not automatable);
+  2-min manual add: official website, App Store ID 6804973353,
+  Google Play ID com.uc.bolekani.
+- **Skipped deliberately**: TAAFT (paid-only, from $49), Futurepedia
+  (signup wall, low impact) — revisit only if a free submit opens.
+- **Still owner-login items**: HN Show post + Reddit post (drafts in
+  §4/§6; post from owner's accounts with disclosure), Crunchbase/LinkedIn
+  company pages, Product Hunt launch day (API + app separate launches).
