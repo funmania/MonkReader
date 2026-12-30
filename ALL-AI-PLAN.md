@@ -290,3 +290,6 @@ cited listicles/directories that omit MonkReader (same loop as §7).
 - **dev.to article PUBLISHED**: dev.to/umangmonkreader/i-built-a-pdf-parser-
   that-detects-chapters-inside-scanned-books-and-a-tts-api-at-0009min-39lo
   (parser/chapter detection, OCR, translation, per-minute API pricing).
+- **X thread POSTED** (Grok x_search surface): x.com/MonkReaderr/status/
+  2138271790606721277 — 3 posts: OCR+parser chapter hopping; translated
+  listening in 17 languages; cheapest pricing + Voice API links.
