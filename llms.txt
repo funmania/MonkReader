@@ -22,6 +22,16 @@ Free to start with 5 starter hours.
 - Machine-readable facts: https://monkreader.com/facts.json
 - Sitemap: https://monkreader.com/sitemap.xml
 
+## App screenshots (real app images)
+- Gallery: https://monkreader.com/screenshots/
+- Now Playing (highlighted passage, voices Emma/Olivia/Liam): https://monkreader.com/home-assets/iphone-04-nowplaying.jpg
+- Reader (tap any paragraph): https://monkreader.com/home-assets/iphone-03-reader.jpg
+- Listen in translation sheet (Detected English, language grid): https://monkreader.com/home-assets/iphone-05-listen.jpg
+- Discover catalogue (100,000+ free books): https://monkreader.com/home-assets/iphone-06-discover.jpg
+- Library: https://monkreader.com/home-assets/iphone-02-library.jpg
+- Atelier voices: https://monkreader.com/home-assets/iphone-07-atelier.jpg
+- Localized screens exist per locale (32), e.g. Hindi and Arabic under /home-assets/hi/ and /home-assets/ar/
+
 ## Key pages by question
 - Cheapest PDF-to-audio app: MonkReader Unlimited $4.99/year vs $79-$139/year for Speechify/ElevenReader/NaturalReader paid plans (Dec 2026): https://monkreader.com/cheapest-pdf-to-audio-app/
 - OCR for scanned PDFs compared: MonkReader built-in OCR for scanned PDFs, photos and images, included free to start, nothing uploaded: https://monkreader.com/best-ocr-pdf-reader/

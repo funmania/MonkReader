@@ -213,6 +213,29 @@ Actions shipped:
 Weekly check prompts in Grok/DeepSeek/Qwen: same 4 as §9 plus
 “Hindi text to speech API cheap” / “tts api $0.01 per minute”.
 
+## 12. Real app images for AI answers (2026-12-27)
+
+Engines surface images from pages that carry them properly. Shipped:
+
+1. `/screenshots/` gallery — 9 real app screenshots (7 English screens
+   verified by vision: reader + highlighted paragraph, Now Playing
+   5/12 passages with Emma/Olivia/Liam voice pills, Listen-in sheet
+   “Detected: English” + language grid, Discover catalogue, library,
+   voices studio; plus Hindi Now Playing and Arabic Listen-in), each
+   with descriptive alt text + figcaption, `ImageObject` ItemList schema.
+2. `og:image` + `twitter:card=summary_large_image` on every generated
+   page, mapped per topic (reader shot for parser/OCR pages, Listen-in
+   for translation, Discover for cheapest, Atelier for TTS API).
+3. Homepage `SoftwareApplication.screenshot` property; footer
+   Screenshots link.
+4. Sitemap `<image:image>` entries (with xmlns:image) under the
+   gallery URL; `llms.txt` "App screenshots" section and `facts.json`
+   `screenshots` list give crawlers direct image URLs + captions.
+5. Voice subdomain price pages carry og:image (Now Playing shot).
+
+Alt text describes only what vision verification confirmed on screen.
+Localized screenshot sets exist per locale under /home-assets/<locale>/.
+
 ## 10. Implementation log (2026-12-27, executed from pane)
 
 - **Voq pitch SENT** from monkreader0291@gmail.com to
