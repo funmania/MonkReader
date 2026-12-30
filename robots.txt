@@ -31,6 +31,15 @@ Allow: /
 User-agent: DeepSeekBot
 Allow: /
 
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-SearchBot
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
 User-agent: Meta-ExternalAgent
 Allow: /
 

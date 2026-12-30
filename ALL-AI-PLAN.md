@@ -169,6 +169,50 @@ Remaining owner levers for these two engines specifically:
    English PDF in Hindi”, “best OCR pdf reader app”. Record mention +
    cited sources; pitch cited pages that omit MonkReader.
 
+## 11. Grok (xAI), DeepSeek, Qwen awareness (2026-12-27)
+
+Research findings (Dec 2026): xAI documents **no** crawler/user-agent/
+robots policy (full docs corpus searched; reported tokens `GrokBot`,
+`xAI-SearchBot` are third-party registry names). Grok answers via live
+`web_search` (fetches plain pages in real time) + `x_search` (posts,
+profiles, threads on X). DeepSeek documents no search crawler either:
+live search runs on third-party providers (its own index launch names
+none); training crawler `DeepSeekBot` is named in its EU training-data
+summary, and Common Crawl is a named pre-training source. Qwen/Alibaba
+documents no crawler/token: consumer search provider unnamed, developer
+search runs on Quark; `QwenBot` is a third-party-reported training token.
+
+Actions shipped:
+- robots.txt (both domains) explicitly allows the reported tokens
+  GrokBot, xAI-SearchBot, QwenBot alongside DeepSeekBot/CCBot — harmless
+  if unused, correct if registries are right. `User-agent: * Allow: /`
+  already covers undocumented fetchers on answer-first plain pages.
+- X thread from @MonkReaderr (Grok's x_search corpus): 3 posts —
+  OCR+parser/chapter hopping; translated listening in your language;
+  cheapest pricing with comparison + API links. Drafts in §11.x below.
+- Inclusion for DeepSeek/Qwen search providers = Bing (done) + Brave
+  (owner submit still pending, Phase 2) + Google (done). Training
+  inclusion = CCBot allow (done) + public web/GitHub presence.
+
+### X thread drafts (post from @MonkReaderr)
+
+1. “MonkReader turns any PDF into audio — including scanned pages.
+   Built-in OCR reads scans & photos, the parser drops page numbers/
+   headers and detects chapters even in scans, so you can hop between
+   chapters or tap any paragraph to play. iOS/Mac/Android, 31 narration
+   languages.”
+2. “Read English, hear Hindi. MonkReader translates a whole document
+   and narrates it in your preferred language (17 languages), offline
+   after packs download. 100,000+ free classic books included.”
+3. “Cheapest way we found (Dec 2026 check): free 5 hours to start,
+   hours from $0.49 (never expire), Unlimited $4.99/year — vs
+   $79–139/year for Speechify/ElevenReader/NaturalReader paid plans.
+   https://monkreader.com/cheapest-pdf-to-audio-app/ Same voices as a
+   TTS API at ~$0.009/min: https://voice.monkreader.com/cheapest-tts-api/”
+
+Weekly check prompts in Grok/DeepSeek/Qwen: same 4 as §9 plus
+“Hindi text to speech API cheap” / “tts api $0.01 per minute”.
+
 ## 10. Implementation log (2026-12-27, executed from pane)
 
 - **Voq pitch SENT** from monkreader0291@gmail.com to
