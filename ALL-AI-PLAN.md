@@ -192,3 +192,10 @@ Remaining owner levers for these two engines specifically:
 - **Still owner-login items**: HN Show post + Reddit post (drafts in
   §4/§6; post from owner's accounts with disclosure), Crunchbase/LinkedIn
   company pages, Product Hunt launch day (API + app separate launches).
+- **HN Show attempt (2026-12-27)**: account `monkreader` created; submit
+  hit HN's new-account Show HN restriction (/showlim) — post not recorded,
+  submissions empty. Retry same draft after account warms up with genuine
+  comments.
+- **dev.to article PUBLISHED**: dev.to/umangmonkreader/i-built-a-pdf-parser-
+  that-detects-chapters-inside-scanned-books-and-a-tts-api-at-0009min-39lo
+  (parser/chapter detection, OCR, translation, per-minute API pricing).
